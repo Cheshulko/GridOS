@@ -1,0 +1,27 @@
+HEADS ABCD
+
+START !!!! D0 @@@@ DDUU
+D0 !!!! START **** RLLR
+D0 ____ START1 **** UUDD
+
+START1 !!!! D1 @@@@ UUDD
+D1 !!!! START1 **** LRRL
+D1 ____ START_ **** DDUU
+
+// part II
+START_ *@@* START0 **** SRRS // START -> START_
+START0 *__* START0 *%%* DDUU
+START0 *%%* INIT **** USSS
+INIT *%%! INIT *__* SDUU
+INIT #*__ INIT @*** RSSS
+INIT @*__ INIT @*** RSSS // add this
+INIT %*__ INIT _*** SSSS
+INIT _*__ BACK **** LSSS
+BACK !*__ BACK **** LSSS
+BACK _*__ MID **** RSSS
+MID **__ MID **$$ RLLR
+MID **!! CEN **** RURL
+CEN *!!! CEN *@__ RURL
+CEN *_!! CEN *___ RSRL
+CEN *!__ CEN *@__ RURL
+CEN ____ STOP ____ SSSS

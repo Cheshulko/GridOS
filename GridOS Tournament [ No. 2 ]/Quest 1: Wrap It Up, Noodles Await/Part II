@@ -1,0 +1,17 @@
+HEADS ABCD
+
+START *!!* START0 **** SRRS
+START0 *__* START0 *%%* DDUU
+START0 *%%* INIT **** USSS
+INIT *%%# INIT *__* SDUU
+INIT #*__ INIT @*** RSSS
+INIT %*__ INIT _*** SSSS
+INIT _*__ BACK **** LSSS
+BACK !*__ BACK **** LSSS
+BACK _*__ MID **** RSSS
+MID **__ MID **$$ RLLR
+MID **!! CEN **** RURL
+CEN *!!! CEN *@__ RURL
+CEN *_!! CEN *___ RSRL
+CEN *!__ CEN *@__ RURL
+CEN ____ STOP ____ SSSS
